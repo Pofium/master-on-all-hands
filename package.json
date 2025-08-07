@@ -1,0 +1,33 @@
+{
+  "name": "master-on-all-hands",
+  "version": "1.0.0",
+  "description": "Professional website for universal handyman services",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s . -l 8000",
+    "dev": "npx serve -s . -l 3000",
+    "build": "echo 'No build step required for static site'",
+    "preview": "npx serve -s . -l 8000"
+  },
+  "keywords": [
+    "handyman",
+    "services",
+    "repair",
+    "maintenance",
+    "portfolio",
+    "website"
+  ],
+  "author": "Master on all hands",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/master-on-all-hands"
+  },
+  "homepage": "https://your-username.github.io/master-on-all-hands",
+  "bugs": {
+    "url": "https://github.com/your-username/master-on-all-hands/issues"
+  }
+}
